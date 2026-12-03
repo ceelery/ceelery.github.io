@@ -1,6 +1,7 @@
 # Adam Warniment | Personal Portfolio
 
-A simple portfolio site highlighting my background in computer science, big data, and data analytics. Thank you for finding this page!
+A simple portfolio site highlighting my background in computer science, big data, and data analytics.
+Thank you for finding this page!
 
 ## Pages
 
